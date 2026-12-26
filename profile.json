@@ -98,7 +98,11 @@
   "projects": {
     "source": "pinned",
     "repos": [],
-    "overrides": {},
+    "overrides": {
+      "Pouletss": {
+        "shape": "cookie"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
